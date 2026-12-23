@@ -1,0 +1,15 @@
+id,normal_d,crash_d,normal_h,crash_h,slope_h_per_day,max_saving_d,fast_track
+A01,4,4,32,32,0,0,Not compressible (external sponsor sign-off)
+A02,5,3,160,190,=(E3-D3)/(B3-C3),=B3-C3,"Lecturer pairs with team (max 2 d, 15 h/d)"
+A03,3,3,24,24,0,0,Not listed in crash table
+A04,6,4,48,78,=(E5-D5)/(B5-C5),=B5-C5,"Lecturer pairs with S1 (max 2 d, 15 h/d); shared across Paths 1-3"
+A08,3,1,24,54,=(E6-D6)/(B6-C6),=B6-C6,"Lecturer pairs with S1 (max 2 d, 15 h/d); shared across Paths 1-3"
+A09,5,3,40,64,=(E7-D7)/(B7-C7),=B7-C7,"Second backend dev joins (2 d crashed of 4 d max, 12 h/d); shared across Paths 1-3"
+A10,7,3,56,104,=(E8-D8)/(B8-C8),=B8-C8,"A10-A11 SS+3 -> SS+1: -2 d, 0 h, rework risk if STOMP contract shifts"
+A11,8,6,64,84,=(E9-D9)/(B9-C9),=B9-C9,"Second frontend dev joins (max 2 d, 10 h/d); Path 1 & 3 only"
+A12,4,2,32,56,=(E10-D10)/(B10-C10),=B10-C10,"Second backend dev joins (max 2 d, 12 h/d); Path 2 only"
+A13,8,6,64,84,=(E11-D11)/(B11-C11),=B11-C11,"Second frontend dev joins (max 2 d, 10 h/d); Path 1 only"
+A17,5,5,120,120,0,0,Not listed in crash table (3 devs already assigned)
+A19,7,4,112,172,=(E13-D13)/(B13-C13),=B13-C13,"Evening sessions + paid tutor (max 3 d, 20 h/d); shared across Paths 1-3"
+A21,3,3,24,24,0,0,Cannot be crashed (deployment cutover)
+A22,3,3,96,96,0,0,Cannot be crashed (live 50-student pilot)
