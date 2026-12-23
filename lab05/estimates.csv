@@ -1,0 +1,24 @@
+id,name,O,M,P,E,sigma,var,duration_days,people,effort_h,comment
+A01,Write and sign the project charter,3,4,5,=(C2+4*D2+E2)/6,=(E2-C2)/6,=G2^2,=ROUND(F2,0),1,=I2*J2*8,PM drafts and sponsor reviews
+A02,"Build WBS, activity list and baseline plan",4,5,8,=(C3+4*D3+E3)/6,=(E3-C3)/6,=G3^2,=ROUND(F3,0),4,=I3*J3*8,All 4 students collaborate with PM
+A03,"Set up repository, CI and Docker Compose",2,3,5,=(C4+4*D4+E4)/6,=(E4-C4)/6,=G4^2,=ROUND(F4,0),1,=I4*J4*8,Standard Spring Boot + Docker template
+A04,Design database schema and Flyway migrations,4,6,10,=(C5+4*D5+E5)/6,=(E5-C5)/6,=G5^2,=ROUND(F5,0),1,=I5*J5*8,Relational schema review adds buffer to P
+A05,"Implement registration, login and JWT auth",5,8,12,=(C6+4*D6+E6)/6,=(E6-C6)/6,=G6^2,=ROUND(F6,0),1,=I6*J6*8,"New tech (Spring Security 7/JWT): P >= 1.5*M; top-3 variance (1.36)"
+A06,Build Quiz and question REST API,4,6,9,=(C7+4*D7+E7)/6,=(E7-C7)/6,=G7^2,=ROUND(F7,0),1,=I7*J7*8,CRUD + OpenAPI docs
+A07,Build quiz editor pages,4,5,8,=(C8+4*D8+E8)/6,=(E8-C8)/6,=G8^2,=ROUND(F8,0),1,=I8*J8*8,Starts on agreed JSON contract
+A08,Design session state machine and events,2,3,5,=(C9+4*D9+E9)/6,=(E9-C9)/6,=G9^2,=ROUND(F9,0),1,=I9*J9*8,Session engine 1/3 (group total E = 15.00 d)
+A09,Implement SessionRegistry and room-code join,4,5,8,=(C10+4*D10+E10)/6,=(E10-C10)/6,=G10^2,=ROUND(F10,0),1,=I10*J10*8,Session engine 2/3 (group total E = 15.00 d)
+A10,Implement question open/close and server timer,4,6,11,=(C11+4*D11+E11)/6,=(E11-C11)/6,=G11^2,=ROUND(F11,0),1,=I11*J11*8,"Session engine 3/3 (15.00 d); concurrency risk, top-3 variance (1.36)"
+A11,Build WebSocket STOMP client library,5,8,13,=(C12+4*D12+E12)/6,=(E12-C12)/6,=G12^2,=ROUND(F12,0),1,=I12*J12*8,"New tech (STOMP/SockJS): P >= 1.5*M; largest variance (1.78)"
+A12,Implement real-time scoring calculation engine,3,4,7,=(C13+4*D13+E13)/6,=(E13-C13)/6,=G13^2,=ROUND(F13,0),1,=I13*J13*8,Speed and accuracy scoring formula
+A13,Build host console page,5,8,12,=(C14+4*D14+E14)/6,=(E14-C14)/6,=G14^2,=ROUND(F14,0),1,=I14*J14*8,Live room control + answer count UI
+A14,Build student play page,5,7,10,=(C15+4*D15+E15)/6,=(E15-C15)/6,=G15^2,=ROUND(F15,0),1,=I15*J15*8,Responsive mobile view with mocked WS start
+A15,Implement live leaderboard broadcast,2,3,5,=(C16+4*D16+E16)/6,=(E16-C16)/6,=G16^2,=ROUND(F16,0),1,=I16*J16*8,Top-N ranking broadcast
+A16,Build results summary and CSV/PDF export,2,3,5,=(C17+4*D17+E17)/6,=(E17-C17)/6,=G17^2,=ROUND(F17,0),1,=I17*J17*8,UTF-8 Khmer font validation included
+A17,Write integration and end-to-end tests,4,5,8,=(C18+4*D18+E18)/6,=(E18-C18)/6,=G18^2,=ROUND(F18,0),3,=I18*J18*8,3 developers test flows to reach >=80% coverage
+A18,Write user guide and operations runbook,3,4,6,=(C19+4*D19+E19)/6,=(E19-C19)/6,=G19^2,=ROUND(F19,0),1,=I19*J19*8,Instructor and ops handover docs
+A19,Run load test and harden performance,4,6,12,=(C20+4*D20+E20)/6,=(E20-C20)/6,=G20^2,=ROUND(F20,0),2,=I20*J20*8,"2 students; 100-client WS tuning, largest variance (1.78)"
+A20,"Configure staging VPS, TLS and reverse proxy",2,3,5,=(C21+4*D21+E21)/6,=(E21-C21)/6,=G21^2,=ROUND(F21,0),1,=I21*J21*8,Wait on external IT dept VPS provisioning
+A21,Deploy production release on VPS,2,3,6,=(C22+4*D22+E22)/6,=(E22-C22)/6,=G22^2,=ROUND(F22,0),1,=I22*J22*8,Prod deploy and smoke test on gicitc.com
+A22,Run the pilot with 50 students,2,3,5,=(C23+4*D23+E23)/6,=(E23-C23)/6,=G23^2,=ROUND(F23,0),4,=I23*J23*8,Full team supports live pilot session
+TOTAL,,=SUM(C2:C23),=SUM(D2:D23),=SUM(E2:E23),=SUM(F2:F23),,=SUM(H2:H23),=SUM(I2:I23),,=SUM(K2:K23),"Total effort = 1208 h; top 3 var: A11 (1.78), A19 (1.78), A05 & A10 (1.36)"
