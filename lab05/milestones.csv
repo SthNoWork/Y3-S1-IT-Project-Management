@@ -1,0 +1,5 @@
+id,name,criterion,week,predecessors
+M1,Plan approved,"Sponsor signs the project charter, WBS and schedule baseline v1.0",2,A02
+M2,MVP session runs end to end,"Host opens a question, a phone submits an answer over WebSocket, and the server timer closes the round",10,"A10,A11,A13,A14"
+M3,Ready for pilot,"Load test with 100 simulated students passes (<=500 ms p95) and the app runs live on gicitc.com",13,"A19,A21"
+M4,Pilot done,"50 students complete one full live session with 0 critical defects and results are exported to CSV",14,A22

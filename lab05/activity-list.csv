@@ -1,0 +1,23 @@
+id,name,work_package,predecessors,relationship,lag_days,owner,note
+A01,Write and sign the project charter,1.1.1,,,0,PM,Charter signed by the sponsor
+A02,"Build WBS, activity list and baseline plan",1.1.2,A01,FS,0,PM,Baseline plan v1.0 approved (M1)
+A03,"Set up repository, CI and Docker Compose",1.2.1,A02,FS,0,S2,Green CI pipeline on main
+A04,Design database schema and Flyway migrations,1.2.2,A03,FS,0,S1,V1 migration applies on Postgres
+A05,"Implement registration, login and JWT auth",1.2.3,A04,FS,0,S1,Auth endpoints issue and verify JWT
+A06,Build Quiz and question REST API,1.3.1,A04,FS,0,S2,CRUD OpenAPI endpoints tested
+A07,Build quiz editor pages,1.3.2,A06,SS,3,S4,SS+3: editor starts on agreed JSON API contract
+A08,Design session state machine and events,1.4.1,A04,FS,0,S1,State diagram and STOMP contract agreed
+A09,Implement SessionRegistry and room-code join,1.4.1,A08,FS,0,S1,6-char room code join works in memory
+A10,Implement question open/close and server timer,1.4.1,A09,FS,0,S1,Authoritative timer broadcasts events
+A11,Build WebSocket STOMP client library,1.4.2,A10,SS,3,S3,SS+3: client starts once STOMP contract freezes
+A12,Implement real-time scoring calculation engine,1.5.1,A10,FS,0,S2,Score formula handles speed and accuracy
+A13,Build host console page,1.4.3,"A05,A11",FS,0,S4,Host launches questions and sees live counts
+A14,Build student play page,1.4.4,A11,FS,-2,S3,FS-2 lead: UI shell starts on mocked WS events
+A15,Implement live leaderboard broadcast,1.5.1,A12,FS,0,S2,Top-N leaderboard updates each round
+A16,Build results summary and CSV/PDF export,1.5.2,A15,FS,0,S4,Results export downloads valid CSV and PDF
+A17,Write integration and end-to-end tests,1.6.1,"A07,A13,A14,A16",FS,0,S2,E2E suite passes with >=80% line coverage
+A18,Write user guide and operations runbook,1.6.1,A17,FF,0,S4,FF+0: guide finishes together with E2E tests
+A19,Run load test and harden performance,1.6.1,A17,FS,0,S1,100 simulated clients <=500 ms p95 latency
+A20,"Configure staging VPS, TLS and reverse proxy",1.6.2,"A03,VPS",FS,0,S2,External dependency: VPS provisioned by IT dept
+A21,Deploy production release on VPS,1.6.2,"A18,A19,A20",FS,0,S2,App live on gicitc.com with green health check
+A22,Run the pilot with 50 students,1.6.3,"A21,VPS",FS,5,PM,FS+5 visible schedule reserve; VPS external
